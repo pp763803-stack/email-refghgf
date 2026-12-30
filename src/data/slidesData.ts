@@ -86,17 +86,17 @@ export const SLIDES_META: SlideMeta[] = [
 ];
 
 export const SLIDE_IMAGES = {
-  intro: '/src/assets/images/slide_intro_robot_1798653231637.jpg',
-  application: '/src/assets/images/slide_applications_robots_1798653233130.jpg',
-  pipeline: '/src/assets/images/slide_pipeline_servers_1798651904719.jpg',
-  step1Auth: '/src/assets/images/slide_pipeline_servers_1798651904719.jpg',
-  step2Urls: '/src/assets/images/slide_applications_robots_1798653233130.jpg',
-  step3NlpMl: '/src/assets/images/slide_disadvantages_robot_1798653234902.jpg',
-  step4Action: '/src/assets/images/slide_advantages_robot_1798653233344.jpg',
-  simulation: '/src/assets/images/slide_pipeline_servers_1798651904719.jpg',
-  advantage: '/src/assets/images/slide_advantages_robot_1798653233344.jpg',
-  disadvantage: '/src/assets/images/slide_disadvantages_robot_1798653234902.jpg',
-  conclusion: '/src/assets/images/slide_conclusion_robots_1798653233915.jpg',
+  intro: '/images/slide-intro.jpg',
+  application: '/images/slide-applications.jpg',
+  pipeline: '/images/slide-servers.jpg',
+  step1Auth: '/images/slide-servers.jpg',
+  step2Urls: '/images/slide-applications.jpg',
+  step3NlpMl: '/images/slide-disadvantages.jpg',
+  step4Action: '/images/slide-advantages.jpg',
+  simulation: '/images/slide-servers.jpg',
+  advantage: '/images/slide-advantages.jpg',
+  disadvantage: '/images/slide-disadvantages.jpg',
+  conclusion: '/images/slide-conclusion.jpg',
 };
 
 export interface PipelineStep {
